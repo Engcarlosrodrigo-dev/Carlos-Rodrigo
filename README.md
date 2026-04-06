@@ -21,6 +21,7 @@ soluções inteligentes com IA generativa.
 ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=flat&logo=databricks&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
 
 **Analytics & Visualização**
 
@@ -60,20 +61,62 @@ soluções inteligentes com IA generativa.
 
 ---
 
-## 📂 Projetos em Destaque
+## 🚀 Projetos em Destaque
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| 🔧 Em breve | Pipeline ETL com enriquecimento via LLM | Python, SQL, LangChain |
-| 🤖 Em breve | Sistema RAG para Q&A sobre documentos | RAG, HuggingFace, LangChain |
-| 📊 Em breve | Dashboard executivo com insights gerados por IA | Power BI, DAX, Python, GPT |
-| 📈 Em breve | Análise de dados com narrativa automática via LLM | Python, Power BI, Claude API |
-| ⚡ Em breve | Pipeline Medallion com Delta Live Tables | Databricks, Delta Lake, Spark |
+### 🏪 [dbt Varejo Analytics](https://github.com/Engcarlosrodrigo-dev/dbt-varejo-analytics)
+> Plataforma analítica dbt para rede de varejo com 120 lojas e R$ 2,8 bilhões de faturamento anual
+
+- ⚡ Reduziu o tempo de geração de relatórios de **6 horas para 12 minutos (-97%)**
+- ✅ Eliminou **14 divergências/mês** entre métricas de diferentes áreas
+- 💰 Economia de **R$ 18.600/mês** em infraestrutura analítica
+- 🏗️ Arquitetura Medallion com camadas Staging → Intermediate → Marts
+- `dbt` `BigQuery` `GitHub Actions` `Delta Lake` `SQL`
+
+---
+
+### 🤖 [Dataflow LangChain](https://github.com/Engcarlosrodrigo-dev/dataflow-langchain)
+> Pipeline multi-agente autônomo com LangChain e padrão ReAct
+
+- 🧠 **5 agentes especializados:** Ingestão, Validação, Transformação, Análise e Relatório
+- ⚙️ Arquitetura baseada em **ReAct (Reasoning + Acting)**
+- 🔄 Orquestração autônoma de tarefas complexas de dados
+- `LangChain` `Python` `ReAct` `Multi-Agent` `GenAI`
+
+---
+
+### 🧠 [ITSM Intelligence](https://github.com/Engcarlosrodrigo-dev/sensr-itsm-intelligence)
+> Sistema de inteligência de dados ITSM integrado à API sensr.IT
+
+- 🎫 Agente LangChain ReAct que analisa **tickets, projetos e SLA** automaticamente
+- 📊 Geração de insights e dashboards HTML/JS em tempo real
+- 🔗 Integração direta com API sensr.IT
+- `LangChain` `ReAct` `Python` `API Integration` `Dashboard`
+
+---
+
+### 🔄 [Microsoft to Open Source Migration](https://github.com/Engcarlosrodrigo-dev/microsoft-to-opensource-migration)
+> Migração completa de stack Microsoft para Open Source
+
+- 💰 Redução de **65% nos custos** de infraestrutura
+- 📋 Decisões de arquitetura documentadas com ADRs
+- 🔧 Substituição de ferramentas proprietárias por alternativas open source
+- `Python` `Open Source` `Cloud` `Arquitetura`
+
+---
+
+### 🚕 [Mobilidade Urbana NYC](https://github.com/Engcarlosrodrigo-dev/mobilidade-urbana-nyc)
+> Análise de ~20 milhões de corridas de táxi em Nova York
+
+- 📊 Processamento de **big data** com Apache Parquet
+- 📈 Dashboards executivos com Power BI e DAX avançado
+- 🗺️ Análise temporal, perfil de passageiros e padrões de mobilidade
+- `Power BI` `DAX` `Apache Parquet` `Python` `Big Data`
 
 ---
 
 ## 📜 Certificações
 
+- 🏆 **Databricks Fundamentals Accreditation** — Databricks Academy (Abr 2026)
 - 🏆 **Enterprise AI and Data Engineering with Databricks** — Coursera (Mar 2026)
 - 🏆 **IBM Generative AI Engineering** — Coursera (Mar 2026)
 - 🏆 **IBM AI Engineering** — Coursera (Mar 2026)
@@ -94,5 +137,5 @@ soluções inteligentes com IA generativa.
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/carlos-rodrigo-91938973a200497)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-rodrigo-91938973a200497)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:carlosrodrigobj@gmail.com)
